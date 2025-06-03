@@ -90,3 +90,15 @@ table tbody tr:nth-child(even) {
 table tbody tr:hover {
     background-color: #f1f1f1; /* Hover effect */
 }
+
+/* Banner Image Styles */
+.banner-image {
+    width: 800px;
+    height: 300px;
+    object-fit: cover; /* Prevents distortion, crops if aspect ratio mismatches */
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px; /* Space below the banner */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Optional: adds a subtle shadow */
+}
