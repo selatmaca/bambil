@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yeni Hakem Ekle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Yeni Hakem Ekle</h2>
+    <form id="addRefereeForm">
+        <div>
+            <label for="lisans_no">Lisans No:</label><br>
+            <input type="text" id="lisans_no" name="lisans_no"><br>
+        </div>
+        <div>
+            <label for="ad_soyad">Ad Soyad:</label><br>
+            <input type="text" id="ad_soyad" name="ad_soyad"><br>
+        </div>
+        <div>
+            <label for="tc_no">TC No:</label><br>
+            <input type="text" id="tc_no" name="tc_no"><br>
+        </div>
+        <div>
+            <label for="ili">İli:</label><br>
+            <input type="text" id="ili" name="ili"><br>
+        </div>
+        <div>
+            <label for="klasmani">Klasmanı:</label><br>
+            <select id="klasmani" name="klasmani">
+                <option value="Aday Hakem">Aday Hakem</option>
+                <option value="İl Hakemi">İl Hakemi</option>
+                <option value="Ulusal Hakem">Ulusal Hakem</option>
+            </select><br>
+        </div>
+        <div>
+            <input type="submit" value="Kaydet">
+        </div>
+    </form>
+    <script src="form_handler.js"></script>
+</body>
+</html>
