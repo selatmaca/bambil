@@ -1,0 +1,7 @@
+[33mWARNING: The legacy expo-cli does not support Node +17. Migrate to the new local Expo CLI: https://blog.expo.dev/the-new-expo-cli-f4250d8e3421.[39m
+[20:04:35] Starting project at /app/frontend
+[20:04:36] Some dependencies are incompatible with the installed expo package version:
+[20:04:36]  - react-native - expected version: 0.72.10 - actual version installed: 0.72.6
+[20:04:36] Your project may not work correctly until you install the correct versions of the packages.
+To install the correct versions of these packages, please run: expo doctor --fix-dependencies,
+or install individual packages by running expo install [package-name ...]
